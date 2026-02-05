@@ -1,0 +1,12 @@
+/target/
+/sftp/
+.mvn/
+mvnw
+mvnw.cmd
+.idea/
+.eclipse/
+.settings/
+.classpath
+.project
+*.log
+*.class
